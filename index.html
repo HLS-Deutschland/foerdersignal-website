@@ -187,6 +187,14 @@
   .frist .actions{margin-top:18px}
   .btn-line{border-color:rgba(20,24,28,.35);color:var(--ink)}.btn-line:hover{border-color:var(--ink)}
 
+  /* Kasten "Neu im Dezember 2026", direkt vor dem Fristenband */
+  .neu{background:var(--white);padding:34px 0;border-top:1px solid var(--line)}
+  .neu h2{font-size:clamp(22px,2.8vw,30px);margin-bottom:4px;color:var(--ink)}
+  .neu-stand{font-family:var(--font-display);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);margin-bottom:16px}
+  .neu-liste{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .neu-liste li{border-left:3px solid var(--amber);background:var(--paper-soft);border-radius:0 4px 4px 0;padding:12px 16px;font-size:15.5px;color:var(--ink-soft);max-width:80ch}
+  .neu-liste strong{color:var(--ink)}
+
   /* Hinweis auf PEK.digital, direkt über dem Fuß */
   .pek-hinweis{background:var(--paper-soft);border-top:1px solid var(--line);padding:30px 0}
   .pek-hinweis .row{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 22px}
@@ -299,16 +307,28 @@
     </div>
   </section>
 
+  <section class="neu" id="neu-dezember" aria-labelledby="neu-h">
+    <div class="wrap">
+      <h2 id="neu-h">Neu im Dezember 2026</h2>
+      <p class="neu-stand">Stand 2. Dezember 2026</p>
+      <ul class="neu-liste">
+        <li><strong>Bayern, Klimabusse:</strong> Der Stichtag 2026 ist vorbei. Der Antrag ist laut Programm bis zum 1. Dezember 2027 für Beschaffungen 2028 vorgesehen.</li>
+        <li><strong>Bund, Busse mit alternativen Antrieben:</strong> Für 2027 stehen laut Verband Deutscher Verkehrsunternehmen deutlich weniger Mittel bereit (130 statt 403 Mio. €). Ein neuer Förderaufruf ist nicht angekündigt.</li>
+        <li><strong>THG-Quote:</strong> Das Umweltbundesamt hat die Werte für 2027 bekannt gemacht.</li>
+      </ul>
+    </div>
+  </section>
+
   <section class="frist" id="frist" aria-labelledby="frist-h">
     <div class="wrap frist-grid">
       <div class="frist-kachel">
         <div class="frist-tag">01.12.</div>
-        <div class="frist-jahr js-frist-jahr">2026</div>
+        <div class="frist-jahr js-frist-jahr">2027</div>
         <div class="frist-rest js-frist-rest" aria-live="polite">Stichtag einmal im Jahr</div>
       </div>
       <div>
         <div class="eyebrow">Aktuell · Bayern · Klimabusse</div>
-        <h2 id="frist-h">Stichtag <span class="js-frist-datum">1. Dezember 2026</span>: bayerische Busförderung</h2>
+        <h2 id="frist-h">Stichtag <span class="js-frist-datum">1. Dezember 2027</span>: bayerische Busförderung</h2>
         <p>Das Programm sieht für Linienbusse im allgemeinen Nahverkehr Festbeträge je Fahrzeug vor, für emissionsfreie Antriebe
         in dieser Höhe (Eckpunkte Klimabusse, Stand 19.07.2024):</p>
         <ul class="frist-betraege">
@@ -317,7 +337,7 @@
           <li>Niederflur + 10.000 €</li>
         </ul>
         <p>Der Antrag ist laut Programm bis zum 1. Dezember des Vorjahres bei der zuständigen Bezirksregierung vorgesehen. Was jetzt
-        eingeht, betrifft die Beschaffung <span class="js-frist-beschaffung">2027</span>. Der Termin kommt einmal im Jahr; Dieselbusse
+        eingeht, betrifft die Beschaffung <span class="js-frist-beschaffung">2028</span>. Der Termin kommt einmal im Jahr; Dieselbusse
         sieht das Programm seit 2025 nicht mehr vor.</p>
         <div class="frist-angebot"><b>Unser Angebot dazu:</b> Wir bereiten den Antrag vor, Sie reichen ein und unterschreiben.
         <b>1.500 € netto je Antrag, unabhängig von der Stückzahl.</b> Auszahlungsantrag und Verwendungsnachweis nach der Beschaffung
@@ -381,7 +401,7 @@
       <div class="stufen" style="margin-top:14px">
         <div class="stufe"><span class="tag">Fahrzeuge</span><h3>Klimabus-Festbetrag</h3>
           <div class="preis">1.500 €<small>netto, je Antrag, unabhängig von der Stückzahl</small></div>
-          <p>Antrag auf die bayerischen Festbeträge je emissionsfreiem Linienbus bei der Bezirksregierung, Stichtag 1. Dezember &#8211; nächster Termin <span class="js-frist-datum">1. Dezember 2026</span>.
+          <p>Antrag auf die bayerischen Festbeträge je emissionsfreiem Linienbus bei der Bezirksregierung, Stichtag 1. Dezember &#8211; nächster Termin <span class="js-frist-datum">1. Dezember 2027</span>.
           Fahrzeugbestandsdatenblatt, Formulare, Nachweise, Fristüberwachung.</p>
           <ul>
             <li>Berechnung der Festbeträge je Buskategorie</li>
